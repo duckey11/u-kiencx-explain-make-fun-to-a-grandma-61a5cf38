@@ -17,11 +17,11 @@ ENTRY = (
 
 
 def main() -> None:
-    out_dir = "/output"
-    if not os.path.isdir(out_dir):
-        os.mkdir(out_dir, 0o755)
-        os.chmod(out_dir, 0o755)
-    path = os.path.join(out_dir, "entry.txt")
+    output_dir = "/output"
+    if not os.path.isdir(output_dir):
+        os.mkdir(output_dir, 0o755)
+        os.chmod(output_dir, 0o755)
+    path = os.path.join(output_dir, "entry.txt")
     with open(path, "w", encoding="utf-8", newline="\n") as handle:
         handle.write(ENTRY)
     os.chmod(path, 0o644)
